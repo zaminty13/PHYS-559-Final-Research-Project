@@ -1,0 +1,2 @@
+readout_7ghz_power,readout_7ghz_db,min_readout_band_power,min_readout_band_db,meets_readout_requirement,worst_candidate_attenuation_db,worst_candidate_frequency_hz,readout_requirement_power,readout_band_low_hz,readout_band_high_hz,candidate_band_low_hz,candidate_band_high_hz
+0.9999998706156097,-5.619093050345045e-07,0.9991394709595595,-0.0037388390584219534,True,62.509260510445245,5500000000.0,0.9,6900000000.0,7100000000.0,4500000000.0,5500000000.0

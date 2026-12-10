@@ -1,0 +1,6 @@
+architecture,observable,screen_applicable,min_readout_band_power,worst_candidate_attenuation_db,passes_90_percent
+Broadband N4 symmetric,Bare two-port power,True,0.9998527899390017,55.912347035149985,True
+Simple series-LC bandpass,Bare two-port power,True,0.9999571884522457,0.05292497282155518,True
+Fixed 5 GHz notch,Bare two-port power,True,0.41047426853854435,11.71453942475801,False
+SQUID held at 4.75 GHz,Bare two-port power,True,0.5119805874531603,8.709527619067728,False
+Xiao static linewidth model,Induced linewidth and susceptibility,False,,,

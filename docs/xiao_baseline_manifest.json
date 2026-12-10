@@ -1,0 +1,330 @@
+{
+  "branch": "filter-development",
+  "baseline_tests": {
+    "passed": 107,
+    "failed": 0,
+    "skipped": 0
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "hash": "732DF094938A9CBE48559727136418E9EB4CE4F9DEA69D6F09ABE375DBBC5A65"
+    },
+    {
+      "path": "tests\\test_broadband_transmission_line.py",
+      "hash": "BEF640FAD90EF2A4EE25DC59B0340C4999206D17F22374D256ACC0ED3B8D07F8"
+    },
+    {
+      "path": "tests\\test_broadband_comparison.py",
+      "hash": "73C611CA6C3FECCD70FA4216364CAA29BEEFC35425A4E2203E0D1CE50D599815"
+    },
+    {
+      "path": "tests\\test_broadband_bandpass.py",
+      "hash": "CE8EE7AD1A8E8CBCC4BF80CEBA554B96EBC9F627321A51BD93FFC1A5A16D5E13"
+    },
+    {
+      "path": "tests\\test_bandpass.py",
+      "hash": "5FAB3C9BBB37D222B8AC7E46495FB82F6C0304731F42045A2D51F63F3EF1A165"
+    },
+    {
+      "path": "tests\\test_fixed_notch.py",
+      "hash": "993A5E158252A567401B66420440B6ED0E606E8B1136F4F557C2DACBA41DEF81"
+    },
+    {
+      "path": "tests\\test_comparisons.py",
+      "hash": "81D5264C3269DE796E9FA14E8C51576C7529405CC35D77429D2790BF9F294381"
+    },
+    {
+      "path": "tests\\test_tunable_notch.py",
+      "hash": "9E42E0B2F2BD94F8412A2A13704F918AFB823D80515B1006AE264318A01F77AB"
+    },
+    {
+      "path": "README.md",
+      "hash": "5F35A497611CD2EECCD17EDD3AFF138A78F4B6FB0DF8ABF093C68A1D2D231A87"
+    },
+    {
+      "path": "requirements.txt",
+      "hash": "DB34D7EBF42343756977691DF5B66DA1E078C97CE4A9793E9A2EF504E4735021"
+    },
+    {
+      "path": "RESEARCH_SUMMARY.md",
+      "hash": "19A8CEAF9758CCCE7CE20589516976339C594C192C54A27362EF13532D4753C9"
+    },
+    {
+      "path": "comparisons\\__init__.py",
+      "hash": "9CB9775A5ECBA2D6EA99814DB38AEBD58CEDC064E6331AF7C3D5392D27C06081"
+    },
+    {
+      "path": "comparisons\\fixed_vs_tunable.py",
+      "hash": "6C423BCB946718F836F2B17275D04FB1B8A330CAB71B8596A51FE08FD7EF0809"
+    },
+    {
+      "path": "comparisons\\fixed_vs_bandpass.py",
+      "hash": "3506407F069B10A48DEDAB95AE8788D13C8D6DAD094CE4BFFC67717AF00731B7"
+    },
+    {
+      "path": "comparisons\\broadband_comparison.py",
+      "hash": "A3DFE822FFDD9BA1C55751314338E65C4F7BCB29EAE6CB7186B490005486049F"
+    },
+    {
+      "path": "results\\bandpass\\operating_point.csv",
+      "hash": "2DEF6E67ED453FC8ED7660AF968E35DC12F960C1B0E202586A1DBE1FCC02F0E4"
+    },
+    {
+      "path": "filters\\common.py",
+      "hash": "362BDDDA6A6FBE8F6B981272B745EE394C8000FDF899C5059E8A15D730B776A4"
+    },
+    {
+      "path": "results\\tunable_notch\\notch_frequency.png",
+      "hash": "CBEEFFB707CFB68EFE9FAC383855EE3ACB2A722E956991DA58A000EE9E6E8EB1"
+    },
+    {
+      "path": "results\\tunable_notch\\inductance.png",
+      "hash": "6AF90AA0A87CDB2430F538F2F4056602FA5190ED076129E2928CF09A4674987D"
+    },
+    {
+      "path": "results\\tunable_notch\\flux_sweep.csv",
+      "hash": "355B007D3228BDB36A33272D564C5476F3507F38E4E4EA12EB85741F2F162F33"
+    },
+    {
+      "path": "results\\tunable_notch\\depth_bandwidth.png",
+      "hash": "EE309A2CE81B72B5E10301AF52E76DF5ACB22381AA60E9E82F144C68CAAFF496"
+    },
+    {
+      "path": "filters\\tunable_notch\\squid.py",
+      "hash": "B08A84B9B7C2D8C473B67C92FD015A3DC85F23D8D806C2A92C5F6D49BBE135DC"
+    },
+    {
+      "path": "filters\\tunable_notch\\simulate.py",
+      "hash": "852ED416F31A71C1770A14FDD10E13BD196798169417A7435289546F66B07B42"
+    },
+    {
+      "path": "filters\\tunable_notch\\plotting.py",
+      "hash": "DA59DBAB762BDC0CD121DA1C2229DCE57801117F44A56AAABB6465D9DB24246D"
+    },
+    {
+      "path": "filters\\tunable_notch\\model.py",
+      "hash": "6EEADF7DAC246EF887EB35404F91CA27B7FD9D6C48076330DBD5AF66140713BC"
+    },
+    {
+      "path": "filters\\reporting.py",
+      "hash": "52CF11C3E0537FDE8592DD7A02AC19873002EF7E612A3FE723F4EC43419955ED"
+    },
+    {
+      "path": "filters\\broadband_bandpass\\__init__.py",
+      "hash": "21D30D25AB1F8F1D430F33540F20BA8AF6EE77A00B229FDE30D6FA3567B288FE"
+    },
+    {
+      "path": "filters\\broadband_bandpass\\transmission_line.py",
+      "hash": "5C6AA72EA53F74D7A4A8B5B16074C1659B3EF49527FB4C0F31AC0807EDA02927"
+    },
+    {
+      "path": "filters\\broadband_bandpass\\simulate.py",
+      "hash": "8040F2740CF2A128E11B45524C60C77B79A459E1A27FF6C2D206AFF945DA0FDD"
+    },
+    {
+      "path": "filters\\broadband_bandpass\\plotting.py",
+      "hash": "1C97F947D6BC3B624DE31D3494C8534E9FC0972E2D05882BFFA130C46835DE1D"
+    },
+    {
+      "path": "filters\\broadband_bandpass\\coupled_mode.py",
+      "hash": "984AAC6A8B4DB97DCA0F58F7AF506E73C1E3D4FD0406547C9DCCF4B06DEACFC5"
+    },
+    {
+      "path": "results\\fixed_notch\\operating_point.csv",
+      "hash": "4D7DF8F7C5052EC05FF19379E4162F464A806E8AE8D111AB868F5B0FB551895C"
+    },
+    {
+      "path": "filters\\fixed_notch\\simulate.py",
+      "hash": "ADA1C2DB83AD1496D7A614963904FAC133F4259F4828D7C1E92DB40A0D705052"
+    },
+    {
+      "path": "filters\\fixed_notch\\model.py",
+      "hash": "10B049FEB661CD6906F8A8FE2ABC4B4F2F61161F945F340A7A22DF6DCBAFA14C"
+    },
+    {
+      "path": "filters\\bandpass\\simulate.py",
+      "hash": "EAE6ED232D3504A5880CB1BB2B2A5DED57494699AB3C10D21724D7616A841E75"
+    },
+    {
+      "path": "filters\\bandpass\\model.py",
+      "hash": "8AEB0149FEA41CDB3DA9DE7EBBE7ECBAB318C9A19D0D4284FE1C272B546A2E4D"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_tunable\\transmission.png",
+      "hash": "4D67BCA9F0654EE0739BE1860AA5F258915FB1B2E78D1FA6A81B50037650EA0A"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_tunable\\target_sweep.csv",
+      "hash": "5333AFCB38AB42C840F3DEC5EFB31D55AB8DAC30D317B29D17BA79F8FF1BAA85"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_tunable\\target_attenuation.png",
+      "hash": "8A092B413ECF121CCDDA0EA8EED7F3004A7550E43F54AA52DB8F21D0F412D4F6"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_tunable\\readout.png",
+      "hash": "70500E38FAC258E13FF1BD0FD646B0F9F859A806DEFA2A8FDF49EA4420E3F071"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_tunable\\operating_points.csv",
+      "hash": "5BDD5CF9C42BC6C92F3E8446718E32F9728EB28F835DD98F2661229842AD2244"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\transmission_line_metrics.csv",
+      "hash": "CEAC80E384594E18250F2FF0921CEBE6F7322657EC24BEE672F322AB5F6CC7FE"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\transmission_line_lengths.csv",
+      "hash": "9351261C9772143217DDEFE1D6F66885186CF3BA1130642E7E966C32E05F2033"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\transmission_line_harmonics.png",
+      "hash": "B360355D9953E9DAF8795C25418F42D4D27D2560BD0B454CBCB7FA0AA1F25A5A"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\transmission_line_harmonics.csv",
+      "hash": "58DC161F10B1A295AB1E54FCC84C7F2082C83D1F0939CF5427902ACCA1CB098F"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\stage_ldos.png",
+      "hash": "B2E2DCD7F40EFE6B4492A5150F1183C6DAEA960080AD0E02EE7B9444A4F8A521"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\stage_ldos.csv",
+      "hash": "C0B3D5858AEFF3BEA079570B0D830330C405A23A92A964ADE844016F04B6D953"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\sixth_order_reproduction.png",
+      "hash": "9F4556AD56CEA07877A56E067F4B6C0FF28FB6B447D8DA0F4D3CD61636689F1C"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\sixth_order_reproduction.csv",
+      "hash": "6B5E50C4D0F3107BF3F3FC4D80CCF60CB00E93CEE0C56A33B5414C87F379FFD7"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\narrowband_convergence.csv",
+      "hash": "0EF689792ABA8376F7F026C460BB520CC8F1768014288A8E28364333CEDBC591"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\fourth_order_nominal.png",
+      "hash": "2AEE8E75BD6F2ED2045B7B0402FB7CC95B44509772D32FA6DD7F92EADF8026D6"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\fourth_order_nominal.csv",
+      "hash": "F21D2280F61D33C2C1D5166D6B47F67A0A1BB5D1C331BCD9F5F925AA29FC15A7"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\filter_order.png",
+      "hash": "73C08035239A8C1F819320E60E20057238176C8FB57659F949526D35C2CC1E2B"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\filter_order.csv",
+      "hash": "6E5140D36FBC5F254F46C5E84AABB2891997AE913356260706740CBE9C852C31"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\design_metrics.csv",
+      "hash": "FFB048B6A81D993C0E627EEE83885A8978F37941A3D46AC8B448E54B56136C32"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\design_coefficients.csv",
+      "hash": "C6ABB98F920F4772FAB0782704F1B07BF23F05BA06A3E03C5B38FF3C4DAA433F"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\coupling_symmetry.png",
+      "hash": "5CA142E684D8AC8F6CA0C969AE5B4B552287FC8C9100BED9E9001D144233E67F"
+    },
+    {
+      "path": "results\\broadband_bandpass\\paper_reproduction\\coupling_symmetry.csv",
+      "hash": "D8B63CF9BE641D2E4A26613FC38211D5B3D8EDD60451C014EC2F0648D59BA9FD"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_bandpass\\transmission.png",
+      "hash": "53C34AC40D5B8779F657B470B3A161D7F0784AE54D14AD81E249BEE8033F7EDD"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_bandpass\\reflection.png",
+      "hash": "6DD51BB734ECC2B171F0718C546952248FBDAD22EBAED3F4BFAB4614C86A60C1"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_bandpass\\comparison.csv",
+      "hash": "744F61738F9B621E732ACB6C69FDD73FD8080BD8D442F7F6E019268C2A302023"
+    },
+    {
+      "path": "results\\comparisons\\fixed_vs_bandpass\\candidate_attenuation.png",
+      "hash": "F392B473473E38BCB5C23125B0AA8C10475DFDAD57BE09E3866574CE6954F7D8"
+    },
+    {
+      "path": "results\\broadband_bandpass\\adapted_design\\design_metrics.csv",
+      "hash": "FB97C9F0D8131B0F99D10CD5FEE954A35759CEC02D9FBD55A203B0151AC5A226"
+    },
+    {
+      "path": "results\\broadband_bandpass\\adapted_design\\model_comparison.csv",
+      "hash": "05ADF01F70413032694EBD4E17091F370410B0290E4A47837FCEE8EB9F8F7BFE"
+    },
+    {
+      "path": "results\\broadband_bandpass\\adapted_design\\model_comparison.png",
+      "hash": "DFB7C66030E75677AC7934CE2C9EFC3F3E4D44C381F57C259A4921B1047117C8"
+    },
+    {
+      "path": "results\\broadband_bandpass\\adapted_design\\operating_points.csv",
+      "hash": "58003A789322018C3087E0732A3D92F6A66EE1E91CB8521569108C8B74F8DFFB"
+    },
+    {
+      "path": "results\\broadband_bandpass\\adapted_design\\response.csv",
+      "hash": "180678F0D111D53B4311B3221E9F7F1E1AF000A7435B5AE3E2CA2CB682ADDFEF"
+    },
+    {
+      "path": "results\\broadband_bandpass\\adapted_design\\transmission_reflection.png",
+      "hash": "8355A339544FC287D978CD2E68ECA21731580A880CBDE959995C0636CB121190"
+    },
+    {
+      "path": "results\\broadband_bandpass\\adapted_design\\transmission_line_operating_points.csv",
+      "hash": "FA7DF3DBFB39B60E0DAD47E02CBA9DC455E947DBF303B0F5EC19D74E8C128148"
+    },
+    {
+      "path": "results\\broadband_bandpass\\adapted_design\\transmission_line_metrics.csv",
+      "hash": "6351DA98B8452C1F616C4BF385BF52AF8A25E2D2752EEDEEE06AE46D1EB08F97"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\versus_squid.png",
+      "hash": "BD730C39ACF244CE68DC1689E378BB58C40AE6F1903A24F4D698CC0FB89D08E6"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\versus_simple_bandpass.png",
+      "hash": "3E34E68AC43A5095AECAF48B62723DD1CE1AF0AB142D00B65F5AA062CC78EDF5"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\versus_fixed_notch.png",
+      "hash": "AF30EFA60A0A7BA0D79318E97249AFF704D14A276FB2FC5E4EA932C7946BA4D1"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\tradeoff.csv",
+      "hash": "A088BD6E8CD336F8C33BF0276C8AFF3CB7AA4D98336399E1F4DFE543E448A3EA"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\retuned_targets.csv",
+      "hash": "71847302F5B1869E28D461F82E7817F44A9CAEE031AC99313CBD9A1CB90B2098"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\retuned_complex.csv",
+      "hash": "B8D98BBD3D82B47156C668D8AF0AAAFD7AD83BEE618E3923444982CB8669F0C5"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\readout_rejection_tradeoff.png",
+      "hash": "2B4F1E5EC1A8FDCF718980F6E3431BE2964C71CEB666F7EC61795EA47C797DD9"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\readout_rejection_metrics.csv",
+      "hash": "BF91A50E80ED9E64BD542A7AB74DD0B4BE2DBEC75C43F3BE04E58F8596763221"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\operating_points.csv",
+      "hash": "A9F9F06942EED0373DD034B157DBB3A826247FBB36A9F43E98927AB4DADC8E0E"
+    },
+    {
+      "path": "results\\comparisons\\broadband_vs_notch\\held_responses.csv",
+      "hash": "BBE3AF20BF3A4CE551BDCAD420821C6FA9F10618EFA0A9EF008D20A48B152BBC"
+    }
+  ]
+}
