@@ -1,0 +1,34 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Keep the research tables and figures tracked.
+results/**/.phys559-*.tmp
+results/proposal/
+/PHYS559_Research.zip.zip
+*.tmp
+*.log
+*.aux
+*.synctex.gz
+/comparisons/architecture.pdf
+
+# Local settings and credentials
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json

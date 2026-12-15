@@ -1,0 +1,2 @@
+center_hz,nominal_bandwidth_hz,center_s21_db,absolute_half_power_low_hz,absolute_half_power_high_hz,measured_bandwidth_hz,max_unitarity_residual
+5700000000.0,500000000.0,-5.619092915339192e-07,5459140319.444988,5956860901.996832,497720582.55184364,3.308465444109266e-14
