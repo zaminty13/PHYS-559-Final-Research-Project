@@ -1,0 +1,75 @@
+\documentclass[border=5pt]{standalone}
+\usepackage[american]{circuitikz}
+\usepackage{amsmath,lmodern}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{fluxblue}{RGB}{25,85,145}
+% Crossed square = Josephson junction. This macro draws a vertical JJ.
+\newcommand{\JJ}[2]{%
+  \draw (#1,#2+0.37)--(#1,#2+0.19);
+  \draw (#1-0.19,#2-0.19) rectangle (#1+0.19,#2+0.19);
+  \draw (#1-0.19,#2-0.19)--(#1+0.19,#2+0.19)
+        (#1-0.19,#2+0.19)--(#1+0.19,#2-0.19);
+  \draw (#1,#2-0.19)--(#1,#2-0.37);}
+\begin{document}
+\begin{circuitikz}[x=0.94cm,y=0.94cm,font=\small, line width=0.85pt]
+\ctikzset{bipoles/length=1.05cm}
+% Transmon: shunt capacitance and two-junction SQUID.
+\draw (0.2,4.7)--(2.7,4.7);
+\draw (0.2,4.7) to[C,l_=$C_q^{\mathrm{sh}}$] (0.2,0.7) -- (2.7,0.7);
+\draw (1.4,4.7)--(1.4,2.97);
+\draw (2.7,4.7)--(2.7,2.97);
+\JJ{1.4}{2.6}
+\JJ{2.7}{2.6}
+\draw (1.4,2.23)--(1.4,0.7);
+\draw (2.7,2.23)--(2.7,0.7);
+\node[ground] at (0.2,0.7) {};
+\node[anchor=south,font=\bfseries\small] at (1.45,5.05) {Tunable transmon};
+\node[font=\footnotesize,align=center] at (2.05,3.55) {SQUID\\$E_{J,q}(\Phi_q)$};
+% Main coupling path.
+\draw (2.7,4.7) to[C,l=$C_g$] (4.2,4.7) -- (7.4,4.7) to[C,l=$C_e$] (9.5,4.7) -- (14.8,4.7);
+\foreach \x in {1.4,2.7} {\fill (\x,4.7) circle(1.4pt);}
+\fill (1.4,0.7) circle(1.4pt);
+\node[anchor=south,font=\bfseries\small] at (5.8,5.05) {Readout resonator};
+% Readout parallel RLC (internal loss represented by 1/Gint).
+\draw (4.2,4.7) to[C,l_=$C_r^{\mathrm{sh}}$] (4.2,0.7) -- (7.4,0.7);
+\draw (5.8,4.7) to[L,l=$L_r$] (5.8,0.7);
+\draw (7.4,4.7) to[R,l=$1/G_{\mathrm{int}}$] (7.4,0.7);
+\node[ground] at (5.8,0.7) {};
+\foreach \x in {4.2,5.8,7.4} {\fill (\x,4.7) circle(1.4pt);}
+\foreach \x in {4.2,5.8,7.4} {\fill (\x,0.7) circle(1.4pt);}
+% Filter shunt from tee after Ce. Ground reference implicit in CPW box.
+\draw (10.7,4.7) to[C,l_=$C_s$] (10.7,3.85);
+\fill (10.7,4.7) circle(1.6pt);
+\node[anchor=south,font=\bfseries\small] at (10.7,5.05) {Shunt Purcell filter};
+\draw (10.7,3.85)--(10.7,3.58);
+\draw[fill=white] (9.95,2.88) rectangle (11.45,3.58);
+\node[align=center,font=\footnotesize] at (10.7,3.23) {CPW\\$Z_c,\ \tau$};
+\draw (10.7,2.88)--(10.7,2.55);
+\draw (9.5,2.55)--(12.0,2.55);
+\draw (9.5,2.55)--(9.5,1.92);
+\draw (10.7,2.55)--(10.7,1.92);
+\JJ{9.5}{1.55}
+\JJ{10.7}{1.55}
+\draw (9.5,1.18)--(9.5,0.7)--(12.0,0.7);
+\draw (10.7,1.18)--(10.7,0.7);
+\draw (12.0,2.55) to[C,l=$C_p$] (12.0,0.7);
+\fill (10.7,2.55) circle(1.4pt);
+\fill (10.7,0.7) circle(1.4pt);
+\node[ground] at (12.0,0.7) {};
+\node[font=\footnotesize,align=left,anchor=west] at (11.65,3.23) {Filter SQUID\\$L_J(\Phi_f)$};
+% Measurement environment: one matched termination.
+\draw (14.8,4.7) to[R,l_={$Z_0=50\,\Omega$}] (14.8,0.7);
+\node[ground] at (14.8,0.7) {};
+\node[font=\bfseries\small,anchor=south] at (14.8,5.05) {Measurement line};
+\node[font=\footnotesize,anchor=north] at (14.8,0.23) {Matched load};
+% Independent shared control line; dashed arrows denote mutual flux only.
+\draw[fluxblue,very thick,-{Latex[length=2.5mm]}] (0.25,-0.85)--(13.1,-0.85);
+\node[fluxblue,anchor=north,font=\bfseries\small] at (6.7,-1.0) {Shared flux-control current $I$};
+\draw[fluxblue,thick,dashed,-{Latex[length=2.0mm]}] (2.05,-0.8)--(2.05,2.45);
+\node[fluxblue,fill=white,inner sep=2pt,anchor=east] at (2.03,0.08) {$M_q$};
+\node[fluxblue,anchor=south,font=\footnotesize] at (2.05,2.48) {$\Phi_q$};
+\draw[fluxblue,thick,dashed,-{Latex[length=2.0mm]}] (10.1,-0.8)--(10.1,1.38);
+\node[fluxblue,fill=white,inner sep=2pt,anchor=east] at (10.08,0.08) {$M_f$};
+\node[fluxblue,anchor=south,font=\footnotesize] at (10.1,1.40) {$\Phi_f$};
+\end{circuitikz}
+\end{document}

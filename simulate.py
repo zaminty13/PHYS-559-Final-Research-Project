@@ -1,4 +1,4 @@
-"""Rebuild the PHYS 559 results, or run one group of calculations."""
+"""Rebuild the results, or run one group of calculations."""
 import argparse
 from pathlib import Path
 from time import perf_counter
@@ -13,9 +13,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=RESULTS, help="Results root (default: results/)")
     parser.add_argument("study", nargs="?", default="all",
-                        choices=("all", "references", "tracking", "idle", "redesign", "final"))
+                        choices=("all", "references", "tracking", "idle", "redesign", "final", "proposal"),
+                        help="Run calculations, or redraw the proposal plots from CSVs under --out")
+    parser.add_argument("--font", type=Path, help="Latin Modern Roman OTF file for the proposal plots")
     args = parser.parse_args()
     out = args.out
+    if args.study == "proposal":
+        from comparisons import proposal
+
+        proposal.run(out, args.font)
+        return
+    if args.font is not None:
+        parser.error("--font only applies to proposal")
     # Leave the historical results/connected_system/ dataset alone.
     for group, study, folder in (
         ("references", lc, out),
