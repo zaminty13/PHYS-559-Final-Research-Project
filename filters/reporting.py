@@ -1,4 +1,4 @@
-"""Small helpers for saving the results shared by the filter simulations."""
+"""CSV and figure output for filter sweeps."""
 
 import csv
 from pathlib import Path
@@ -11,13 +11,26 @@ RESULTS = Path(__file__).resolve().parents[1] / "results"
 
 
 def magnitude_db(coefficient):
-    """Convert a wave amplitude to dB, keeping an exact zero as negative infinity."""
+    """Keep a true transmission zero at -inf dB."""
     with np.errstate(divide="ignore"):
         return 20 * np.log10(np.abs(coefficient))
 
 
+def column_rows(columns, **labels):
+    """Put case labels first and reject uneven columns."""
+    for values in zip(*columns.values(), strict=True):
+        yield {**labels, **dict(zip(columns, values, strict=True))}
+
+
+def broadcast_rows(columns, **labels):
+    """Expand scalars and mesh axes before flattening a parameter sweep."""
+    arrays = np.broadcast_arrays(*columns.values())
+    flat = {key: a.ravel() for key, a in zip(columns, arrays, strict=True)}
+    return list(column_rows(flat, **labels))
+
+
 def write_csv(path, rows):
-    """Stream full-precision rows and replace an earlier result only after a complete write."""
+    """Replace the old CSV only after all rows have been written."""
     path = Path(path)
     rows = iter(rows)
     first = next(rows, None)
@@ -38,22 +51,13 @@ def write_csv(path, rows):
         pending.unlink(missing_ok=True)
 
 
-def fixed_comparison_row(model, kind, target_hz, inductance_h):
-    """Collect the original 5 and 7 GHz checks for one fixed LC design."""
-    probes = [5e9, 7e9]
-    network = model.build_network(probes, inductance_h)
-    _, ideal_s21 = model.analytical(probes, inductance_h)
-    low, high = model.half_power_edges(inductance_h)
-    topologies = {"notch": "series LC to ground", "bandpass": "series LC in signal path"}
-    row = {
-        "circuit": kind, "topology": topologies[kind], "inductance_h": inductance_h,
-        "capacitance_f": model.C, "z0_ohm": model.Z0, "resonance_hz": target_hz,
-        "half_power_low_hz": low, "half_power_high_hz": high, "bandwidth_hz": high - low,
-    }
-    for i, probe in enumerate(probes):
-        tag = f"{probe / 1e9:g}ghz"
-        row[f"ideal_s21_db_{tag}"] = magnitude_db(ideal_s21[i])
-        row[f"ideal_transmitted_power_fraction_{tag}"] = abs(ideal_s21[i]) ** 2
-        row[f"network_abs_s21_{tag}"] = abs(network.s[i, 1, 0])
-        row[f"network_abs_s11_{tag}"] = abs(network.s[i, 0, 0])
-    return row
+def save_figure(fig, path, title, *, top=.94):
+    from matplotlib import pyplot as plt
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fig.suptitle(title, fontsize=12)
+    for ax in fig.axes:
+        ax.grid(True, alpha=.25)
+    fig.tight_layout(rect=(0, 0, 1, top))
+    fig.savefig(path, dpi=180)
+    plt.close(fig)

@@ -1,0 +1,17 @@
+kind,target_s,criterion,fine_biases,coarse_biases,fine_step_hz,coarse_step_hz,bracket_hz,changed_component_counts,max_shared_bias_edge_change_hz,changed_common_component_count,max_common_edge_change_hz
+lc,0.0001,lifetime,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+lc,0.0001,lifetime_readout,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+lc,0.0005,lifetime,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+lc,0.0005,lifetime_readout,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+lc,0.001,lifetime,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+lc,0.001,lifetime_readout,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+lc,0.01,lifetime,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+lc,0.01,lifetime_readout,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+cpw,0.0001,lifetime,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+cpw,0.0001,lifetime_readout,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+cpw,0.0005,lifetime,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+cpw,0.0005,lifetime_readout,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+cpw,0.001,lifetime,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+cpw,0.001,lifetime_readout,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+cpw,0.01,lifetime,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0
+cpw,0.01,lifetime_readout,129,65,2500000.0,5000000.0,100.0,0,0.0,0,0.0

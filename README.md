@@ -1,8 +1,8 @@
 # PHYS 559 · Shared-current Purcell filters
 
-Can one flux-control current keep a protective filter notch aligned with a transmon across 4.5–5.5 GHz while passing readout power across 6.9–7.1 GHz? This repository models the qubit spectrum, flux map, and filter response. The connected qubit lifetime is the next research question.
+Can one flux-control current protect a transmon across 4.5–5.5 GHz while preserving its 7 GHz readout? This repository includes the qubit spectrum, flux map, bare filter scattering and a connected qubit–readout–bath calculation.
 
-The ideal LC design tracks within 0.541 MHz. A 2 ps, 50 Ω coplanar waveguide (CPW) terminated by a SQUID and matched at zero flux gives 13.12 MHz maximum error, 23.23 dB worst rejection at the qubit, and 96.49% minimum readout power. The waveguide parameters are illustrative. The present two-port screen requires 90% readout power. A target lifetime will be needed to set an allowable tracking error. [Current status](PROJECT_STATUS.md) · [Research history](RESEARCH_SUMMARY.md)
+The ideal LC design tracks within 0.541 MHz. An illustrative 2 ps, 50 Ω coplanar waveguide (CPW) terminated by a SQUID and peak-matched at zero flux gives 13.12 MHz maximum error. In a lossless filter with matched external readout linewidth, this shared CPW gives at least 82.4 ms radiative lifetime with the reference couplings. Including the assumed readout-internal loss reduces the minimum to 0.542 ms. [Current status](PROJECT_STATUS.md) · [Research history](RESEARCH_SUMMARY.md)
 
 ## Models and results
 
@@ -14,6 +14,7 @@ The ideal LC design tracks within 0.541 MHz. A 2 ps, 50 Ω coplanar waveguide (C
 | Xiao tunable resonator filter | [Midpoint SQUID and damped readout/filter modes](filters/xiao_tunable) | [Source audit](docs/xiao_model_audit.md) · [Static linewidths](results/xiao_tunable) · [7 GHz adaptation](results/comparisons/xiao_vs_existing) |
 | Single-current LC design | [Charge-basis transmon](models/transmon.py) · [Flux map and tracking](shared_control) | [Trial results](docs/milestone_4_tracking_results.md) · [Numerical tables](results/shared_control) |
 | SQUID-terminated waveguide | [Shunt-branch model](filters/squid_terminated_cpw/model.py) | [Circuit, derivation and limits](docs/squid_terminated_cpw.md) · [Data and figures](results/squid_terminated_cpw) |
+| Connected qubit, readout and bath | [Circuit](connected_system/circuit.py) · [Comparisons and calibration](connected_system/simulate.py) | [Architecture summary](results/connected_system/architecture_summary.csv) · [Allowable mismatch](results/connected_system/tolerance) · [Control and fabrication](results/connected_system/variation) · [SQUID regime](results/connected_system/regime) |
 
 Numerical frequencies in the tables are in Hz unless the column specifies angular units. Through power is `|S21|²` between matched ports. Rejection is `−10 log10(power)` in dB. Xiao’s readout linewidth and susceptibility have different units and cannot be ranked on the power screen. [Scientific review](docs/scientific_review.md)
 
@@ -37,3 +38,5 @@ $projectPython = (Resolve-Path '.\.venv\Scripts\python.exe').Path
 ~~~
 
 These commands regenerate all 51 CSVs and 38 figures in `results/`. The fixed-versus-tunable comparison includes the standalone `filters.tunable_notch.simulate` outputs. The last two commands also accept `--out DIRECTORY`. For an independent full rebuild, copy `filters/`, `models/`, `comparisons/` and `shared_control/` into an empty directory and run the simulation commands there with the original environment’s absolute Python path. Run the archive tests in the project checkout, where the saved data and manifests live.
+
+Run `& $projectPython -m connected_system.simulate` for the connected study. Its default destination is `results/connected_system/`. Use `--out DIRECTORY` to generate an independent copy. The `*_mismatch_grid.npz` files open with `numpy.load`. Rows index qubit flux and columns index signed notch displacement. The companion CSVs contain refined boundaries and the overlap with the fixed device’s reachable flux range.

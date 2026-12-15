@@ -1,9 +1,12 @@
-"""Independent charge, phase and asymptotic checks on the tunable transmon."""
+"""Charge and phase spectra, dispersive shifts and independent diagonalization."""
 from dataclasses import replace
+
 import numpy as np
 import pytest
-from scipy.special import mathieu_a,mathieu_b
-from models.transmon import Transmon,calibrate
+from scipy.special import mathieu_a, mathieu_b
+
+from connected_system.circuit import Circuit
+from models.transmon import Transmon, calibrate, State, charge_chi_hz, chi_hz, dressed_chi_hz, state
 
 
 def test_quartic_sweep_preserves_scalar_values_and_half_flux_cusp():
@@ -31,7 +34,7 @@ def test_charge_limit_and_hermiticity():
 
 @pytest.mark.parametrize('flux',[0.,.26,.43,.49])
 def test_mathieu_phase_spectrum(flux):
-    """Periodic phase eigenfunctions at ng=0 supply independent even/odd characteristic values."""
+    """Check the ng=0 spectrum against even and odd Mathieu solutions."""
     q=calibrate()
     z=-q.josephson(flux)[0]/(2*q.ec)
     reference=q.ec*np.sort([mathieu_a(0,z),mathieu_a(2,z),mathieu_b(2,z)])
@@ -43,7 +46,7 @@ def test_mathieu_phase_spectrum(flux):
 
 
 def test_charge_cutoff_refinement():
-    """Increase the charge window at fractional offset charge and test stability of gaps."""
+    """Check the charge cutoff away from integer ng."""
     q=Transmon(ng=.31,d=.15)
     for u in [0,.16,.27,.45]:
         ref=replace(q,cutoff=26).frequency(u)
@@ -53,7 +56,7 @@ def test_charge_cutoff_refinement():
 
 @pytest.mark.parametrize('d',[0.,.15,-.3])
 def test_phasors_periodicity_and_sensitivity(d):
-    """Compare SQUID magnitude with a complex sum and eigenvector slopes with central differences."""
+    """Check the phasor sum and compare slopes with finite differences."""
     q=Transmon(d=d,ng=.21)
     for u in [.01,.13,.26,.42]:
         phasor=((1+d)*np.exp(1j*np.pi*u)+(1-d)*np.exp(-1j*np.pi*u))/2
@@ -84,6 +87,56 @@ def test_calibration_inverse_and_charging_correction():
 
 @pytest.mark.parametrize('kwargs',[dict(ec=-1),dict(d=1.1),dict(ng=np.nan),dict(cutoff=1)])
 def test_invalid_parameters(kwargs):
-    """Reject inputs with undefined energy, charge basis or imbalance."""
     with pytest.raises(ValueError):
         Transmon(**kwargs)
+
+
+def test_charge_basis_against_existing_spectrum_and_larger_cutoff():
+    q = calibrate(d=.15, ng=.2)
+    u = np.array([[0., .1], [.2, .3]])
+    s = state(q, u)
+    ref = state(replace(q, cutoff=24, ng=q.ng + 1), u)
+    for idx in np.ndindex(u.shape):
+        e0, e1, e2, _ = q.spectrum(u[idx])
+        np.testing.assert_allclose(s.levels_hz[idx][:3], [0, e1-e0, e2-e0], atol=.002)
+    np.testing.assert_allclose(s.n01, ref.n01, rtol=1e-12)
+    np.testing.assert_allclose(s.charge, s.charge.swapaxes(-2, -1), atol=1e-12)
+    assert np.all(s.alpha_hz < 0)
+
+
+def test_reference_coupling_and_ordinary_frequency_conventions():
+    q = calibrate()
+    u = q.inverse(5e9)
+    n = state(q, u).n01
+    np.testing.assert_allclose(Circuit.from_targets(n).g_hz(n, np.array([7e9, 7e9/4])), [100e6, 50e6])
+    assert chi_hz(5_000_000_000, -250_000_000, 7_000_000_000, 100_000_000) == pytest.approx(-1e7 / 18)
+    assert np.isnan(chi_hz(7e9, -250e6, 7e9, 1e8))
+    assert chi_hz(5e9, 0., 7e9, 1e8) == 0.
+
+
+def test_multilevel_matches_direct_transition_sum_and_weak_dressing():
+    # Independent g/e shifts for a weakly anharmonic ladder with n12=sqrt(2)*n01.
+    fq, fr, alpha, g = 5e9, 7e9, -250e6, 5e6
+    n = np.diag([1., np.sqrt(2)], 1)
+    s = State(np.array([0, fq, 2*fq + alpha]), n + n.T)
+    inverse = lambda t: 1/(t - fr) + 1/(t + fr)
+    expected = g**2 * (inverse(fq) - inverse(fq + alpha))
+    assert charge_chi_hz(s, fr, g) == pytest.approx(expected)
+    assert dressed_chi_hz(s, fr, g) == pytest.approx(expected, rel=0.0001)
+    assert np.isnan(charge_chi_hz(s, fq, g))
+    assert charge_chi_hz(s, fq, 0) == dressed_chi_hz(s, fq, 0) == 0.
+
+
+def test_readout_dressing_basis_convergence_across_operating_band():
+    q = calibrate()
+    u = [q.inverse(f) for f in [4.5e9, 5e9, 5.5e9]]
+    nref = state(q, u[1]).n01
+    dressed = []
+    for levels, photons in [(5, 4), (9, 6), (11, 7)]:
+        s = state(q, u, levels)
+        g = Circuit.from_targets(nref).g_hz(s.n01)
+        dressed.append(dressed_chi_hz(s, 7e9, g, photons=photons))
+        np.testing.assert_allclose(dressed[-1], charge_chi_hz(s, 7e9, g), rtol=.017)
+    np.testing.assert_allclose(dressed[0], dressed[2], atol=150., rtol=0.)
+    np.testing.assert_allclose(dressed[1], dressed[2], atol=.1, rtol=0.)
+    assert np.all(np.diff(dressed[2]) < 0.)

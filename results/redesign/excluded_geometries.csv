@@ -1,0 +1,145 @@
+coupling_f,parallel_f,delay_s,line_ohm,series_h,reason
+4e-13,4.0000000000000006e-14,1e-11,75,1.2e-09,flux lobe exhausted
+4e-13,4.0000000000000006e-14,2e-11,35,1.2e-09,flux lobe exhausted
+4e-13,4.0000000000000006e-14,2e-11,50,1.2e-09,positive LJ cannot reach peak
+4e-13,4.0000000000000006e-14,2e-11,75,3e-10,positive LJ cannot reach peak
+4e-13,4.0000000000000006e-14,2e-11,75,6e-10,positive LJ cannot reach peak
+4e-13,4.0000000000000006e-14,2e-11,75,1.2e-09,positive LJ cannot reach peak
+4e-13,1e-13,1e-11,75,1.2e-09,flux lobe exhausted
+4e-13,1e-13,2e-11,35,1.2e-09,flux lobe exhausted
+4e-13,1e-13,2e-11,50,1.2e-09,positive LJ cannot reach peak
+4e-13,1e-13,2e-11,75,3e-10,positive LJ cannot reach peak
+4e-13,1e-13,2e-11,75,6e-10,positive LJ cannot reach peak
+4e-13,1e-13,2e-11,75,1.2e-09,positive LJ cannot reach peak
+4e-13,2e-13,1e-11,75,1.2e-09,flux lobe exhausted
+4e-13,2e-13,2e-11,35,1.2e-09,flux lobe exhausted
+4e-13,2e-13,2e-11,50,1.2e-09,positive LJ cannot reach peak
+4e-13,2e-13,2e-11,75,3e-10,positive LJ cannot reach peak
+4e-13,2e-13,2e-11,75,6e-10,positive LJ cannot reach peak
+4e-13,2e-13,2e-11,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-12,75,1.2e-09,flux lobe exhausted
+6.000000000000001e-13,4.0000000000000006e-14,5e-12,35,1.2e-09,flux lobe exhausted
+6.000000000000001e-13,4.0000000000000006e-14,5e-12,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,5e-12,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,1e-11,35,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,1e-11,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,1e-11,75,6e-10,flux lobe exhausted
+6.000000000000001e-13,4.0000000000000006e-14,1e-11,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,35,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,35,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,50,3e-10,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,50,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,75,0.0,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,75,3e-10,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,75,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,4.0000000000000006e-14,2e-11,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-12,75,1.2e-09,flux lobe exhausted
+6.000000000000001e-13,1e-13,5e-12,35,1.2e-09,flux lobe exhausted
+6.000000000000001e-13,1e-13,5e-12,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,5e-12,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,1e-11,35,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,1e-11,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,1e-11,75,6e-10,flux lobe exhausted
+6.000000000000001e-13,1e-13,1e-11,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,35,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,35,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,50,3e-10,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,50,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,75,0.0,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,75,3e-10,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,75,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,1e-13,2e-11,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-12,75,1.2e-09,flux lobe exhausted
+6.000000000000001e-13,2e-13,5e-12,35,1.2e-09,flux lobe exhausted
+6.000000000000001e-13,2e-13,5e-12,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,5e-12,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,1e-11,35,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,1e-11,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,1e-11,75,6e-10,flux lobe exhausted
+6.000000000000001e-13,2e-13,1e-11,75,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,35,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,35,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,50,3e-10,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,50,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,50,1.2e-09,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,75,0.0,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,75,3e-10,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,75,6e-10,positive LJ cannot reach peak
+6.000000000000001e-13,2e-13,2e-11,75,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-12,35,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-12,50,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-12,75,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,5e-12,35,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,5e-12,50,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,5e-12,75,6e-10,flux lobe exhausted
+8e-13,4.0000000000000006e-14,5e-12,75,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,1e-11,35,6e-10,no valid 5–32 fF match in bracket
+8e-13,4.0000000000000006e-14,1e-11,35,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,1e-11,50,6e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,1e-11,50,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,1e-11,75,3e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,1e-11,75,6e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,1e-11,75,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,35,3e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,35,6e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,35,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,50,0.0,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,50,3e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,50,6e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,50,1.2e-09,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,75,0.0,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,75,3e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,75,6e-10,positive LJ cannot reach peak
+8e-13,4.0000000000000006e-14,2e-11,75,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,2e-12,35,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,2e-12,50,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,2e-12,75,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,5e-12,35,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,5e-12,50,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,5e-12,75,6e-10,flux lobe exhausted
+8e-13,1e-13,5e-12,75,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,1e-11,35,6e-10,no valid 5–32 fF match in bracket
+8e-13,1e-13,1e-11,35,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,1e-11,50,6e-10,positive LJ cannot reach peak
+8e-13,1e-13,1e-11,50,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,1e-11,75,3e-10,positive LJ cannot reach peak
+8e-13,1e-13,1e-11,75,6e-10,positive LJ cannot reach peak
+8e-13,1e-13,1e-11,75,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,35,3e-10,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,35,6e-10,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,35,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,50,0.0,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,50,3e-10,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,50,6e-10,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,50,1.2e-09,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,75,0.0,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,75,3e-10,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,75,6e-10,positive LJ cannot reach peak
+8e-13,1e-13,2e-11,75,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,2e-12,35,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,2e-12,50,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,2e-12,75,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,5e-12,35,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,5e-12,50,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,5e-12,75,6e-10,no valid 5–32 fF match in bracket
+8e-13,2e-13,5e-12,75,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,1e-11,35,6e-10,no valid 5–32 fF match in bracket
+8e-13,2e-13,1e-11,35,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,1e-11,50,6e-10,positive LJ cannot reach peak
+8e-13,2e-13,1e-11,50,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,1e-11,75,3e-10,positive LJ cannot reach peak
+8e-13,2e-13,1e-11,75,6e-10,positive LJ cannot reach peak
+8e-13,2e-13,1e-11,75,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,35,3e-10,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,35,6e-10,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,35,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,50,0.0,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,50,3e-10,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,50,6e-10,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,50,1.2e-09,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,75,0.0,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,75,3e-10,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,75,6e-10,positive LJ cannot reach peak
+8e-13,2e-13,2e-11,75,1.2e-09,positive LJ cannot reach peak
