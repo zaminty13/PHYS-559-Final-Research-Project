@@ -61,26 +61,6 @@ Individual workflows are available through `references`, `tracking`, `idle`, `re
 
 The earlier `results/connected_system/` dataset is retained for historical comparison. Current connected-system calculations are stored in `results/connected_system_audit/`.
 
-## Proposal figures
-
-After running the full simulation, regenerate the four proposal data plots using Latin Modern Roman:
-
-```powershell
-$font = Join-Path $out 'lmroman10-regular.otf'
-Invoke-WebRequest -Uri 'https://mirrors.mit.edu/CTAN/fonts/lm/fonts/opentype/public/lm/lmroman10-regular.otf' -OutFile $font
-& $python -W error -m simulate proposal --out $out --font $font
-```
-
-The figures are saved in `$out\proposal`.
-
-The [circuit schematic](comparisons/architecture.tex) can be compiled separately using Tectonic:
-
-```powershell
-tectonic --untrusted --outdir "$out\proposal" comparisons\architecture.tex
-```
-
-Neither TeX nor the additional font is required for the numerical simulations.
-
 ## Limitations
 
 The radiative relaxation times exclude internal and contact losses. Fabrication sensitivity results depend on the assumed parameter variations and do not establish experimental fabrication yield. Projected Kerr coefficients describe the filter branch under a short-circuit boundary condition. The driven-transmon calculations estimate coherent leakage rather than experimental readout fidelity.
